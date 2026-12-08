@@ -1,0 +1,13 @@
+checkpoint: .\checkpoints\standard_demo_final.pt
+attention: standard  step: 1499
+prompt: 'Once upon a time'
+
+--- sample 1 ---
+Once upon a time and a unting way and its way to the whole world is in the right. After the great way to the own of the
+
+--- sample 2 ---
+Once upon a time that they can be very little than the first point to the first of the most small body. In a other way of a 
+
+--- sample 3 ---
+Once upon a time. The first great way to be a whole or time, when do know a thing that is only possible for that it will be
+

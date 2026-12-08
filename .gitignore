@@ -1,0 +1,7 @@
+__pycache__/
+*.pt
+*.pth
+*.bin
+qikai_snapshot/data/
+qikai_snapshot/tokenizer/data/processed/
+qikai_snapshot/tokenizer/corpus.txt

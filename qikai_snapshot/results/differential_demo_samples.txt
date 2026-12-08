@@ -1,0 +1,13 @@
+checkpoint: .\checkpoints\differential_demo_final.pt
+attention: differential  step: 1499
+prompt: 'Once upon a time'
+
+--- sample 1 ---
+Once upon a time. But the few days was a "the word of the end in the next years of the same world. The Sag is not
+
+--- sample 2 ---
+Once upon a time of the right of the same thing to be the main new way to be a common time or that it are used to the
+
+--- sample 3 ---
+Once upon a time of the same way, and it will be not to be to be the same place. In the result, the example, it is
+
