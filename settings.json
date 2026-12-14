@@ -1,0 +1,8 @@
+{
+  "split_seed": 1234,
+  "model": "demo (dim 256, 6 layers, 4 heads, seq 512, vocab 8002)",
+  "max_steps": 1500,
+  "seeds": [1, 2, 3],
+  "attention_types": ["standard", "differential"],
+  "note": "Everything else comes from the snapshot's TrainConfig. Only attention type changes."
+}
