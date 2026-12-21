@@ -1,0 +1,10 @@
+{
+  "general": {
+    "loss": 3.3965,
+    "perplexity": 29.86
+  },
+  "sciq": {
+    "loss": 3.2104,
+    "perplexity": 24.79
+  }
+}
